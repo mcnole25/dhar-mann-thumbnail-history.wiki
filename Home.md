@@ -33,3 +33,14 @@ In late 2022, many newly created videos had a thumbnail style similar to this. T
 ![late-2023-alt](https://github.com/user-attachments/assets/6ec489b5-8236-4260-bbe8-6ebd63911e5b)
 When late 2023 came around, they started experimenting with different thumbnail styles. They were sometimes all lowercase, or only shown the first 4 words of the title. You may remember these styles on specific videos like:
 * Mom Puts One Child Over Other
+* This Evil House Sitter Destroys Home
+* Spoiled Girl Demands Car For Birthday
+* Rich Girl Refuses To Tip Waitress
+
+# Series/Bonus Thumbnails (Early 2024 to Today)
+
+![early-2024](https://github.com/user-attachments/assets/78bb3228-1c05-4d50-823c-b502a194b094)
+![mid-2024](https://github.com/user-attachments/assets/321647dd-44f8-4ea0-9eb2-d59667ca0d36)
+Many people got tired of Dhar Mann when it became 2024. But they kept on going by changing thumbnails. In many series like "Jay's World Season 2" or "Sister Secrets", the thumbnails usually had a yellow outline.
+
+In mid 2024, most thumbnails finally became "normal". But when new videos were created, the title would change within 2-3 days. This style is used now as I'm writing this. (30 September 2024)
