@@ -37,10 +37,15 @@ When late 2023 came around, they started experimenting with different thumbnail 
 * Spoiled Girl Demands Car For Birthday
 * Rich Girl Refuses To Tip Waitress
 
-# Series/Bonus Thumbnails (Early 2024 to Today)
+# Series/Bonus Thumbnails (Early 2024 to Mid 2024)
 
 ![early-2024](https://github.com/user-attachments/assets/78bb3228-1c05-4d50-823c-b502a194b094)
 ![mid-2024](https://github.com/user-attachments/assets/321647dd-44f8-4ea0-9eb2-d59667ca0d36)
 Many people got tired of Dhar Mann when it became 2024. But they kept on going by changing thumbnails. In many series like "Jay's World Season 2" or "Sister Secrets", the thumbnails usually had a yellow outline.
 
-In mid 2024, most thumbnails finally became "normal". But when new videos were created, the title would change within 2-3 days. This style is used now as I'm writing this. (30 September 2024)
+In mid 2024, most thumbnails finally became "normal". But when new videos were created, the title would change within 2-3 days.
+
+# Ripoff Looking Titles (Late 2024 to Today)
+![Untitled](https://github.com/user-attachments/assets/afab543a-b7cf-4556-aa94-e3cdbbd21ae1)
+
+Dhar Mann recently dropped a new thumbnail style where there's sometimes 2 lines of text with the font changed. This style is used now as of 4 November 2024.
