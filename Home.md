@@ -6,13 +6,13 @@ Dhar Mann Thumbnail History - Illustrations of Dhar Mann thumbnails from 2021-20
 
 ![late-2020](https://github.com/user-attachments/assets/6828dd04-555c-4d1f-be7a-88ebf4a85ed2)
 
-In late 2020, Dhar Mann thumbnails commonly had 4 lines of text with a translucent text background. Before Dhar Mann had millions of subscribers, videos were about 5-10 minutes long. This thumbnail style was originally made in 2019, and would linger until around March 2021.
+In late 2020, Dhar Mann thumbnails commonly had 4 lines of text with a translucent text background. Before Dhar Mann had millions of subscribers, videos were about 5-10 minutes long. This thumbnail style was originally made in 2019, & would linger until around March 2021.
 
 # Modern Thumbnails (Mid 2021 to Early 2022)
 
 ![late-2021](https://github.com/user-attachments/assets/03ff1165-68ec-4f32-94e1-f97e824a163e)
 
-When Dhar Mann started to gain popularity, he changed many of the thumbnails to have a more modern logo and a 3-line text style. This is the style that most Dhar Mann watchers may remember.
+When Dhar Mann started to gain popularity, he changed many of the thumbnails to have a more modern logo & a 3-line text style. This is the style that most Dhar Mann watchers may remember.
 
 **Note: Illustrations of thumbnails beyond this point were edited by me.**
 
@@ -20,7 +20,7 @@ When Dhar Mann started to gain popularity, he changed many of the thumbnails to 
 ![mid-2022](https://github.com/user-attachments/assets/e56bfaae-ad9e-480b-86b7-395d7a043704)
 ![mid-2022-alt](https://github.com/user-attachments/assets/e50057e1-51f8-499b-9b75-1e7d529a74fb)
 
-During Dhar Mann's 2022 era, thumbnails were commonly being changed and revised. Sometimes there were thumbnails with an azure background, others were different. Video durations were becoming as long as 20 minutes during this time.
+During Dhar Mann's 2022 era, thumbnails were commonly being changed & revised. Sometimes there were thumbnails with an azure background, others were different. Video durations were becoming as long as 20 minutes during this time.
 
 # "Coloured" Thumbnails (Late 2022 to Early 2023)
 
@@ -45,7 +45,7 @@ Many people got tired of Dhar Mann when it became 2024. But they kept on going b
 
 In mid 2024, most thumbnails finally became "normal". But when new videos were created, the title would change within 2-3 days.
 
-# Ripoff Looking Titles (Late 2024 to Today)
+# Parody Looking Titles (Late 2024 to Today)
 ![Untitled](https://github.com/user-attachments/assets/afab543a-b7cf-4556-aa94-e3cdbbd21ae1)
 
 Dhar Mann recently dropped a new thumbnail style where there's sometimes 2 lines of text with the font changed. This style is used now as of 4 November 2024.
